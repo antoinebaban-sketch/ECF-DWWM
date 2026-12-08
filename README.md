@@ -232,7 +232,6 @@ Démarche complète et justifications : voir le **dossier technique**, section D
 |-------------|-------|
 | `main`      | Code stable / production |
 | `develop`   | Intégration des fonctionnalités |
-
 | `feature/*` | Une branche par fonctionnalité, fusionnée dans `develop` (`--no-ff`) après test |
 
 Chaque fonctionnalité part de `develop` sur une branche dédiée ; `develop` est fusionnée dans `main`
